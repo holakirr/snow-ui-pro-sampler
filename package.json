@@ -1,0 +1,25 @@
+{
+	"name": "snow-ui-pro-sampler",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc --noEmit && vite build",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"@holakirr/snow-ui": "5.3.19",
+		"@phosphor-icons/react": "2.1.10",
+		"radix-ui": "1.9.1",
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@tailwindcss/vite": "4.3.3",
+		"tailwindcss": "4.3.3",
+		"@types/react": "19.3.4",
+		"@types/react-dom": "19.3.0",
+		"typescript": "6.0.3",
+		"vite": "8.4.4"
+	}
+}

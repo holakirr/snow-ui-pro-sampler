@@ -1,0 +1,4 @@
+@import 'tailwindcss';
+@import '@holakirr/snow-ui/theme.css';
+@source '../node_modules/@holakirr/snow-ui/dist';
+body { margin: 0; font-family: system-ui, sans-serif; }
