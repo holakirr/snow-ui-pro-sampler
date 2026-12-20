@@ -121,7 +121,7 @@ export const UsageMeters = ({
       )
     }
     const limit = format(meter.limit)
-    const share = meter.limit > 0 ? meter.used / meter.limit : 1
+    const share = meter.limit > 0 ? meter.used / meter.limit : Number(meter.used > 0)
     const warn = share >= (meter.warnAt ?? 0.8)
     const labelId = `${id}-${meter.id}`
     return (
@@ -149,7 +149,7 @@ export const UsageMeters = ({
         </div>
         <Progress
           aria-labelledby={labelId}
-          value={Math.min(meter.used, meter.limit)}
+          value={Math.min(meter.used, meter.limit || 1)}
           max={meter.limit || 1}
           getValueLabel={() =>
             m.valueText(meter.label, used, limit, percent(share))
