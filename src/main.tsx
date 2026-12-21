@@ -77,7 +77,7 @@ function App() {
 					</div>
 				</div>
 				<footer className="text-14">
-					<a href="https://pro.snow-ui.holakirr.com/" className="underline">
+					<a href="https://pro.snow-ui.holakirr.com/#via-sampler" className="underline">
 						Explore all Snow UI Pro blocks and templates →
 					</a>
 				</footer>
